@@ -1,0 +1,6 @@
+{
+  "name": "ReelMatch",
+  "description": "ReelMatch is an advanced movie and web series recommendation system that suggestions personalized titles based on genre, storyline similarity, cast, director, user watch history, mood selections, ratings, languages, and trending metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
